@@ -22,4 +22,4 @@ Reuso de Software (QXD0068) - Profa. Carla Ilane (carlailane@alu.ufc.br)
 
 ### [Projeto] (https://github.com/Brendo94/GamePOO/wiki/Projeto)
 
-### Documentação
+### [Documentação] (https://github.com/Brendo94/GamePOO/wiki/Documenta%C3%A7%C3%A3o)
