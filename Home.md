@@ -8,10 +8,8 @@ Universidade Federal do Ceará - [Campus Quixadá](http://www.quixada.ufc.br/)
 
 [Curso de Engenharia de Software](http://www.es.ufc.br/)
 
-### Disciplinas
+### Disciplina
 Introdução ao Desenvolvimento de Jogos (QXD0078) - Profa. Paulyne Jucá (paulyne@ufc.br)
-
-Reuso de Software (QXD0068) - Profa. Carla Ilane (carlailane@alu.ufc.br)
 
 ### Colaboradores
 * Brendo Colaço (brendocbb@alu.ufc.br)
