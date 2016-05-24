@@ -17,7 +17,7 @@ Reuso de Software (QXD0068) - Profa. Carla Ilane (carlailane@alu.ufc.br)
 * Brendo Colaço (brendocbb@alu.ufc.br)
 * Jefferson Silva (jefferson_barbosa@alu.ufc.br)
 * Léuson Mário (leuson@alu.ufc.br)
-* Rogério Carvalho (rogerio_carvalho@alu.ufc.br)
+* Rogério Carvalho (rogerio_carvalho15@alu.ufc.br)
 * Wellington Lucas (wellington.tylon@alu.ufc.br)
 
 ### [Projeto] (https://github.com/Brendo94/GamePOO/wiki/Projeto)
