@@ -20,6 +20,6 @@ Reuso de Software (QXD0068) - Profa. Carla Ilane (carlailane@alu.ufc.br)
 * Rogério Carvalho (rogerio_carvalho@alu.ufc.br)
 * Wellington Lucas (wellington.tylon@alu.ufc.br)
 
-### Projeto
+### [Projeto] (https://github.com/Brendo94/GamePOO/wiki/Projeto)
 
 ### Documentação
